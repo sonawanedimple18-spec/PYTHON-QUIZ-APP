@@ -65,7 +65,102 @@ Step 5: Enjoy playing BrainBolt!
 
 📸 PROJECT SCREENSHOTS
 
-Screenshots of the running application can be added here.
+SCREENSHOTS.
+## Screenshots
+
+Explore the BrainBolt interface and its main features.
+
+### 1. Start Screen
+![Start Screen](Screenshot%202026-12-02%20000921.png)
+
+### 2. Question Screen
+![Question Screen](Screenshot%202026-12-02%20001230.png)
+
+### 3. Answer Screen
+![Answer Screen](Screenshot%202026-12-02%20001300.png)
+
+### 4. Score Screen
+![Score Screen](Screenshot%202026-12-02%20001520.png)
+
+### 5. Result Screen
+![Result Screen](Screenshot%202026-12-02%20001543.png)
+
+FEATURES.
+
+Feature = What it does
+
+User Login = Different users can access the app
+
+Question Database = Stores questions using SQLite
+
+Difficulty Levels = Easy, Medium, Hard
+
+Random Questions = Different questions every time
+
+Review Answers = See explanations after the quiz
+
+Sound Effects = Sounds for correct/incorrect answers
+
+Export Results = Save results as a report
+
+Admin Panel = Add, edit and delete questions
+
+
+📂 PROJECT STRUCTURE.
+
+BrainBolt/
+│
+├── assets/
+
+│   ├── logo.png
+
+
+│   └── screenshots/
+
+│
+├── database/
+
+│   └── quiz.db
+
+│
+├── app.py
+
+├── questions.py
+
+├── score.py
+
+│
+├── README.md
+
+├── requirements.txt
+
+└── .gitignore
+
+
+
+📌 FILE DESCRIPTION.
+
+File / Folder|  Description
+
+"assets/"    | Stores images and application resources
+
+"database/"  | Stores quiz database
+
+"app.py"     | Main application file
+
+"questions.py" | Manages quiz questions
+
+"score.py"  | Calculates quiz scores
+ 
+"README.md"  | Project documentation
+
+"requirements.txt"  | Python dependencies
+ 
+".gitignore"   | Files excluded from GitHub
+
+
+
+
 
 👩‍💻 DEVELOPER
 
@@ -78,8 +173,10 @@ Project Name: BrainBolt
 Language: Python
 
 ---
-🌟 Thank you_ for visiting BrainBolt! 🌟
+🌟 Thank you for visiting BrainBolt! 🌟
  Keep Learning. Keep Coding. Keep Growing! 🚀
 
 
- 
+
+
+
